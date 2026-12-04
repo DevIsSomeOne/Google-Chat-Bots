@@ -4,8 +4,52 @@ Google Chat Bots
 This repository contains browser-console bots for Google Chat.
 
 advanceddicebot.js
-Advanced dice roller: watches Google Chat for !dice, extracts the sender's display name, removes common UI noise and timestamps, and sends a six-sided dice result with a Unicode die face.
+Watches for the !dice command, extracts and cleans the sender's display name, and sends a random six-sided dice result with a Unicode die face.
 
-afKbot.js
-afKbot.js
+afkbot.js
+Tracks a configured display name and AFK status, sends timed messages at configured clock times, and automatically responds when that person is mentioned.
 
+allparmonsterbot.js
+Provides a floating UI that scans up to 1,000 loaded messages and reports the user with the longest message found.
+
+anonymousbot.js
+Applies a privacy mode by blurring all images and replacing displayed names with labels such as User A, User B, and so on.
+
+blanktext.js
+Inserts a blank or glitch-looking Unicode character into the Google Chat compose box.
+
+dicebot.js
+Watches Google Chat for !dice and sends a random six-sided dice result.
+
+ghostbot.js
+Adds a blur effect to the newest message and patches browser visibility/intersection behavior to help suppress read indicators while active.
+
+heavyadvancedresponsebot.js
+A full-featured chat bot with games and utilities, including Hangman, trivia, Wordle, blackjack, Tic-Tac-Toe, Mad Libs, weather, Wikipedia, anagrams, rock-paper-scissors, shipping, dice, compliments, roasts, AFK tracking, a virtual casino, ragebait controls, and more.
+
+lexicalbot.js
+Provides a floating vocabulary analysis UI that scans loaded messages for a target user and calculates the percentage of unique words used.
+
+liteadvancedresponsebot.js
+A lightweight multi-feature chat bot offering Trivia, Hangman, Wordle, weather, dice, compliments, and hug/kiss responses.
+
+messageduelbot.js
+Provides a two-user message duel UI that counts and compares how many loaded messages belong to two entered display names.
+
+replybot.js
+Automatically sends a configured response, after a cooldown, whenever a configured display name posts a new message.
+
+singleparmonster.js
+Provides a target-name UI that scans loaded messages and reports the longest message sent by that specific user.
+
+spambot.js
+Repeatedly sends the message "lol" every two seconds until the interval is stopped manually.
+
+textcounterbot.js
+Counts loaded messages and provides a floating live counter that can scroll through the chat history to reach and count all available messages.
+
+timebot.js
+Posts "It's [time]" in chat whenever the clock reaches one of its configured target times.
+
+welcomebot.js
+Watches for join or added-to-space notifications and sends an automated welcome message when a new member is detected.
