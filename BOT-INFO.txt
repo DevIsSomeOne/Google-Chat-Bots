@@ -1,0 +1,11 @@
+Google Chat Bots
+================
+
+This repository contains browser-console bots for Google Chat.
+
+advanceddicebot.js
+Advanced dice roller: watches Google Chat for !dice, extracts the sender's display name, removes common UI noise and timestamps, and sends a six-sided dice result with a Unicode die face.
+
+afKbot.js
+afKbot.js
+
